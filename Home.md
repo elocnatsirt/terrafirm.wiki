@@ -1,1 +1,1 @@
-Welcome to the terrafirm wiki!
+Terrafirm is a project that enforces best practices for your Terraform project.
