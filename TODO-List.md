@@ -8,3 +8,5 @@
   - S3 bucket versioning might be enough for this
 * Add secrets with PGP
   - Dunno how TF currently does secrets. I saw mention of PGP keys. It would be interesting to allow Terrafirm to automatically handle secret values based on environments, perhaps inside a database even (for instance TF already locks with Dynamo, so why not store secrets there too?).
+* State encryption
+  - https://github.com/hashicorp/terraform/issues/9556
